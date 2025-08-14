@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hospital Service Finder</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1>Hospital Service Finder</h1>
+</header>
+
+<section class="search-section">
+    <h2>Find Hospitals by Service</h2>
+    <input type="text" id="service-input" placeholder="Enter service (e.g., Cardiology)">
+    <button id="search-btn">Search</button>
+    <div id="hospital-cards" class="cards-container"></div>
+</section>
+
+<section class="appointment-section">
+    <h2>Book an Appointment</h2>
+    <form id="appointment-form">
+        <input type="text" id="hospital-name" placeholder="Hospital Name" required>
+        <input type="text" id="department" placeholder="Department" required>
+        <input type="date" id="date" required>
+        <input type="time" id="time" required>
+        <button type="submit">Book Appointment</button>
+    </form>
+    <div id="appointments"></div>
+</section>
+
+<section class="emergency-section">
+    <h2>Emergency Contacts</h2>
+    <ul>
+        <li>Ambulance: <a href="tel:108">108</a></li>
+        <li>Blood Bank: <a href="tel:9999999999">9999999999</a></li>
+        <li>Police: <a href="tel:100">100</a></li>
+    </ul>
+</section>
+
+<footer>
+    <p>&copy; 2025 Hospital Finder. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
